@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Color Palette</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <h1>Pick a Color</h1>
+
+        <section class="layout">
+            <!-- Palette -->
+            <table class="palette">
+                <tr>
+                    <td data-color="red"></td>
+                    <td data-color="green"></td>
+                    <td data-color="blue"></td>
+                </tr>
+                <tr>
+                    <td data-color="orange"></td>
+                    <td data-color="purple"></td>
+                    <td data-color="magenta"></td>
+                </tr>
+            </table>
+
+            <!-- History -->
+            <aside class="history">
+                <h2>History</h2>
+                <ul id="historyList"></ul>
+            </aside>
+        </section>
+
+        <!-- Output -->
+        <section id="output"></section>
+    </main>
+</body>
+</html>
